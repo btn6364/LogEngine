@@ -1,0 +1,10 @@
+#pragma once
+#include <string>
+#include <unordered_map>
+#include <vector>
+
+class Indexer {
+public:
+    std::unordered_map<std::string, std::vector<int>>
+    buildIndex(const std::string& filename);
+};
