@@ -2,6 +2,9 @@
 #include <fstream>
 #include <sstream>
 
+// Implementation of the Indexer class
+// This function reads a file and builds an index mapping each word to the line 
+// numbers where it appears.
 std::unordered_map<std::string, std::vector<int>>
 Indexer::buildIndex(const std::string& filename) {
     std::unordered_map<std::string, std::vector<int>> index;

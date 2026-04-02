@@ -1,6 +1,8 @@
 #include "storage.h"
 #include <fstream>
 
+// Implementation of the Storage class
+// This function saves the index to a file, writing each word followed by the line numbers where it appears.
 void Storage::save(
     const std::unordered_map<std::string, std::vector<int>>& index,
     const std::string& filename) {
