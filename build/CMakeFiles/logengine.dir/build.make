@@ -76,71 +76,71 @@ CMakeFiles/logengine.dir/src/main.cpp.o: CMakeFiles/logengine.dir/flags.make
 CMakeFiles/logengine.dir/src/main.cpp.o: /Users/baonguyen/Projects/logengine/src/main.cpp
 CMakeFiles/logengine.dir/src/main.cpp.o: CMakeFiles/logengine.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/baonguyen/Projects/logengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/logengine.dir/src/main.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/main.cpp.o -MF CMakeFiles/logengine.dir/src/main.cpp.o.d -o CMakeFiles/logengine.dir/src/main.cpp.o -c /Users/baonguyen/Projects/logengine/src/main.cpp
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/main.cpp.o -MF CMakeFiles/logengine.dir/src/main.cpp.o.d -o CMakeFiles/logengine.dir/src/main.cpp.o -c /Users/baonguyen/Projects/logengine/src/main.cpp
 
 CMakeFiles/logengine.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/logengine.dir/src/main.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/main.cpp > CMakeFiles/logengine.dir/src/main.cpp.i
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/main.cpp > CMakeFiles/logengine.dir/src/main.cpp.i
 
 CMakeFiles/logengine.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/logengine.dir/src/main.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/main.cpp -o CMakeFiles/logengine.dir/src/main.cpp.s
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/main.cpp -o CMakeFiles/logengine.dir/src/main.cpp.s
 
 CMakeFiles/logengine.dir/src/indexer.cpp.o: CMakeFiles/logengine.dir/flags.make
 CMakeFiles/logengine.dir/src/indexer.cpp.o: /Users/baonguyen/Projects/logengine/src/indexer.cpp
 CMakeFiles/logengine.dir/src/indexer.cpp.o: CMakeFiles/logengine.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/baonguyen/Projects/logengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/logengine.dir/src/indexer.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/indexer.cpp.o -MF CMakeFiles/logengine.dir/src/indexer.cpp.o.d -o CMakeFiles/logengine.dir/src/indexer.cpp.o -c /Users/baonguyen/Projects/logengine/src/indexer.cpp
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/indexer.cpp.o -MF CMakeFiles/logengine.dir/src/indexer.cpp.o.d -o CMakeFiles/logengine.dir/src/indexer.cpp.o -c /Users/baonguyen/Projects/logengine/src/indexer.cpp
 
 CMakeFiles/logengine.dir/src/indexer.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/logengine.dir/src/indexer.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/indexer.cpp > CMakeFiles/logengine.dir/src/indexer.cpp.i
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/indexer.cpp > CMakeFiles/logengine.dir/src/indexer.cpp.i
 
 CMakeFiles/logengine.dir/src/indexer.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/logengine.dir/src/indexer.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/indexer.cpp -o CMakeFiles/logengine.dir/src/indexer.cpp.s
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/indexer.cpp -o CMakeFiles/logengine.dir/src/indexer.cpp.s
 
 CMakeFiles/logengine.dir/src/searcher.cpp.o: CMakeFiles/logengine.dir/flags.make
 CMakeFiles/logengine.dir/src/searcher.cpp.o: /Users/baonguyen/Projects/logengine/src/searcher.cpp
 CMakeFiles/logengine.dir/src/searcher.cpp.o: CMakeFiles/logengine.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/baonguyen/Projects/logengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/logengine.dir/src/searcher.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/searcher.cpp.o -MF CMakeFiles/logengine.dir/src/searcher.cpp.o.d -o CMakeFiles/logengine.dir/src/searcher.cpp.o -c /Users/baonguyen/Projects/logengine/src/searcher.cpp
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/searcher.cpp.o -MF CMakeFiles/logengine.dir/src/searcher.cpp.o.d -o CMakeFiles/logengine.dir/src/searcher.cpp.o -c /Users/baonguyen/Projects/logengine/src/searcher.cpp
 
 CMakeFiles/logengine.dir/src/searcher.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/logengine.dir/src/searcher.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/searcher.cpp > CMakeFiles/logengine.dir/src/searcher.cpp.i
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/searcher.cpp > CMakeFiles/logengine.dir/src/searcher.cpp.i
 
 CMakeFiles/logengine.dir/src/searcher.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/logengine.dir/src/searcher.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/searcher.cpp -o CMakeFiles/logengine.dir/src/searcher.cpp.s
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/searcher.cpp -o CMakeFiles/logengine.dir/src/searcher.cpp.s
 
 CMakeFiles/logengine.dir/src/storage.cpp.o: CMakeFiles/logengine.dir/flags.make
 CMakeFiles/logengine.dir/src/storage.cpp.o: /Users/baonguyen/Projects/logengine/src/storage.cpp
 CMakeFiles/logengine.dir/src/storage.cpp.o: CMakeFiles/logengine.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/baonguyen/Projects/logengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/logengine.dir/src/storage.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/storage.cpp.o -MF CMakeFiles/logengine.dir/src/storage.cpp.o.d -o CMakeFiles/logengine.dir/src/storage.cpp.o -c /Users/baonguyen/Projects/logengine/src/storage.cpp
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/storage.cpp.o -MF CMakeFiles/logengine.dir/src/storage.cpp.o.d -o CMakeFiles/logengine.dir/src/storage.cpp.o -c /Users/baonguyen/Projects/logengine/src/storage.cpp
 
 CMakeFiles/logengine.dir/src/storage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/logengine.dir/src/storage.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/storage.cpp > CMakeFiles/logengine.dir/src/storage.cpp.i
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/storage.cpp > CMakeFiles/logengine.dir/src/storage.cpp.i
 
 CMakeFiles/logengine.dir/src/storage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/logengine.dir/src/storage.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/storage.cpp -o CMakeFiles/logengine.dir/src/storage.cpp.s
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/storage.cpp -o CMakeFiles/logengine.dir/src/storage.cpp.s
 
 CMakeFiles/logengine.dir/src/utils.cpp.o: CMakeFiles/logengine.dir/flags.make
 CMakeFiles/logengine.dir/src/utils.cpp.o: /Users/baonguyen/Projects/logengine/src/utils.cpp
 CMakeFiles/logengine.dir/src/utils.cpp.o: CMakeFiles/logengine.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/baonguyen/Projects/logengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/logengine.dir/src/utils.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/utils.cpp.o -MF CMakeFiles/logengine.dir/src/utils.cpp.o.d -o CMakeFiles/logengine.dir/src/utils.cpp.o -c /Users/baonguyen/Projects/logengine/src/utils.cpp
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/logengine.dir/src/utils.cpp.o -MF CMakeFiles/logengine.dir/src/utils.cpp.o.d -o CMakeFiles/logengine.dir/src/utils.cpp.o -c /Users/baonguyen/Projects/logengine/src/utils.cpp
 
 CMakeFiles/logengine.dir/src/utils.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/logengine.dir/src/utils.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/utils.cpp > CMakeFiles/logengine.dir/src/utils.cpp.i
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/baonguyen/Projects/logengine/src/utils.cpp > CMakeFiles/logengine.dir/src/utils.cpp.i
 
 CMakeFiles/logengine.dir/src/utils.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/logengine.dir/src/utils.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/utils.cpp -o CMakeFiles/logengine.dir/src/utils.cpp.s
+	/opt/homebrew/bin/g++-15 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/baonguyen/Projects/logengine/src/utils.cpp -o CMakeFiles/logengine.dir/src/utils.cpp.s
 
 # Object files for target logengine
 logengine_OBJECTS = \
