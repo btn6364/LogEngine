@@ -104,6 +104,7 @@ $ grep "ERROR" big.log
 ```
 
 - Total elapsed time: **~1.6 seconds**
+
 **LogEngine search using the inverted index:**
 ```
 Search time: 0.000227 seconds
