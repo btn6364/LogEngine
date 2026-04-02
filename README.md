@@ -92,3 +92,22 @@ Here's the output. The ERROR keyword exists in line 1 and line 4 of the example 
 Line: 1
 Line: 4
 ```
+
+## 🚀 Benchmarking
+
+We compared the performance of LogEngine against the standard `grep` command on a large log file (`big.log`, 1 million lines) when searching for the keyword `ERROR`.
+
+**Grep search:**
+```
+$ grep "ERROR" big.log 
+0.39s user 0.38s system 48% cpu 1.595 total
+```
+
+- Total elapsed time: **~1.6 seconds**
+**LogEngine search using the inverted index:**
+```
+Search time: 0.000227 seconds
+```
+
+- **Speedup:** ~7000x faster than `grep`  
+- This demonstrates the efficiency of pre-built inverted indexes for repeated queries on large log files.
